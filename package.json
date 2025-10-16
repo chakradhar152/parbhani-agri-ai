@@ -1,0 +1,16 @@
+{
+  "name": "notes-wala-caet-parbhani",
+  "version": "1.0.0",
+  "description": "Notes Wala CAET Parbhani - Notes, PYP and OpenAI Chatbot (Demo + Firebase integration)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "firebase-admin": "^11.10.0",
+    "openai": "^5.0.0"
+  }
+}

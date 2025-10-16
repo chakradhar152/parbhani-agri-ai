@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notes Wala CAET Parbhani</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Notes Wala — CAET Parbhani</h1>
+    <p class="sub">Notes, Previous Year Papers आणि AI Chatbot</p>
+  </header>
+
+  <main class="container">
+    <section class="left card">
+      <h2>Notes & Previous Year Papers</h2>
+      <p class="small">Admin ला फाईल अपलोड करण्यासाठी खाली फॉर्म वापरा. (Production मध्ये Firebase/Auth आवश्यक)</p>
+
+      <div class="upload-row">
+        <input id="title" placeholder="File title (उदा. Soil_Mechanics_2019)" />
+        <input id="file" type="file" />
+        <button id="upload">अपलोड</button>
+      </div>
+
+      <h3>Files</h3>
+      <input id="search" placeholder="शोधा (उदा. soil, 2019, theory)" />
+      <ul id="files" class="list"></ul>
+    </section>
+
+    <aside class="right card">
+      <h2>AI Chatbot</h2>
+      <div class="chat">
+        <div id="messages" class="messages"></div>
+        <div class="footer">
+          <input id="msg" placeholder='प्रश्न विचाराः (उदा. "2018 Soil mechanics paper कुठे मिळेल?")' />
+          <button id="send">पाठवा</button>
+        </div>
+      </div>
+      <p class="small">Backend जोडल्यास chatbot OpenAI वापरून प्रत्यक्ष उत्तर देईल.</p>
+    </aside>
+  </main>
+
+  <footer class="card footer-note">
+    <small>Prepared for <strong>College of Agricultural Engineering & Technology, Parbhani</strong> — "Notes Wala CAET Parbhani"</small>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
